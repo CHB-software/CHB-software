@@ -6,9 +6,10 @@
   <a href="https://chb-software.com/en/contact"><img src="./assets/btn-start.svg" height="44" alt="Start a project"></a>
   <a href="https://wa.me/15819052993"><img src="./assets/btn-whatsapp.svg" height="44" alt="WhatsApp"></a>
   <a href="mailto:CHB-software@protonmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
+  <a href="https://www.linkedin.com/in/charafeddine-bourzami-653590458"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
-I'm Charafeddine, an independent full-stack developer working as **CHB Software**. I take a business that runs on spreadsheets and paper and give it one system: ERP, online store, invoicing or payroll. I build it end to end and launch it on the company's own server or in the cloud.
+I'm Charafeddine, an independent full-stack developer. **CHB Software** is the name I work under: it's me, not a company. I take a business that runs on spreadsheets and paper and give it one system: ERP, online store, invoicing or payroll. I build it end to end and launch it on the company's own server or in the cloud.
 
 ### Stack
 
@@ -23,6 +24,7 @@ I'm Charafeddine, an independent full-stack developer working as **CHB Software*
   <img src="./assets/stack/php.svg" width="88" alt="PHP">
   <img src="./assets/stack/nodedotjs.svg" width="88" alt="Node.js">
   <img src="./assets/stack/payloadcms.svg" width="88" alt="Payload CMS">
+  <img src="./assets/stack/postgresql.svg" width="88" alt="PostgreSQL">
   <img src="./assets/stack/mysql.svg" width="88" alt="MySQL">
   <img src="./assets/stack/sqlite.svg" width="88" alt="SQLite">
   <img src="./assets/stack/redis.svg" width="88" alt="Redis">
@@ -30,7 +32,6 @@ I'm Charafeddine, an independent full-stack developer working as **CHB Software*
   <img src="./assets/stack/nginx.svg" width="88" alt="NGINX">
   <img src="./assets/stack/cloudflare.svg" width="88" alt="Cloudflare">
   <img src="./assets/stack/letsencrypt.svg" width="88" alt="Let's Encrypt">
-  <img src="./assets/stack/github.svg" width="88" alt="GitHub">
 </p>
 
 ### Selected work
