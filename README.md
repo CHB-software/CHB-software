@@ -2,6 +2,12 @@
   <a href="https://chb-software.com/en"><img src="./assets/banner.svg" width="100%" alt="Charafeddine Bourzami, full-stack developer, CHB Software. Ideas into systems."></a>
 </p>
 
+<p align="center">
+  <a href="https://chb-software.com/en/contact"><img src="./assets/btn-start.svg" height="44" alt="Start a project"></a>
+  <a href="https://wa.me/15819052993"><img src="./assets/btn-whatsapp.svg" height="44" alt="WhatsApp"></a>
+  <a href="mailto:CHB-software@protonmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
+</p>
+
 I'm Charafeddine, an independent full-stack developer working as **CHB Software**. I take a business that runs on spreadsheets and paper and give it one system: ERP, online store, invoicing or payroll. I build it end to end and launch it on the company's own server or in the cloud.
 
 ### Stack
@@ -37,5 +43,7 @@ I'm Charafeddine, an independent full-stack developer working as **CHB Software*
 My repositories are private: client systems and products still in development. The case studies show what the systems do.
 
 ### Start a project
+
+Send me the spreadsheet or the process that slows you down. I'll tell you honestly whether software can fix it.
 
 [chb-software.com](https://chb-software.com/en/contact) · [CHB-software@protonmail.com](mailto:CHB-software@protonmail.com) · Arabic, French, English
