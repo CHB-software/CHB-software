@@ -1,16 +1,41 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://chb-software.com/en"><img src="./assets/banner.svg" width="100%" alt="Charafeddine Bourzami, full-stack developer, CHB Software. Ideas into systems."></a>
+</p>
 
-<!--
-**CHB-software/CHB-software** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Charafeddine, an independent full-stack developer working as **CHB Software**. I take a business that runs on spreadsheets and paper and give it one system: ERP, online store, invoicing or payroll. I build it end to end and launch it on the company's own server or in the cloud.
 
-Here are some ideas to get you started:
+### Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="./assets/stack/react.svg" width="88" alt="React">
+  <img src="./assets/stack/nextdotjs.svg" width="88" alt="Next.js">
+  <img src="./assets/stack/vuedotjs.svg" width="88" alt="Vue.js">
+  <img src="./assets/stack/typescript.svg" width="88" alt="TypeScript">
+  <img src="./assets/stack/tailwindcss.svg" width="88" alt="Tailwind CSS">
+  <img src="./assets/stack/vite.svg" width="88" alt="Vite">
+  <img src="./assets/stack/laravel.svg" width="88" alt="Laravel">
+  <img src="./assets/stack/php.svg" width="88" alt="PHP">
+  <img src="./assets/stack/nodedotjs.svg" width="88" alt="Node.js">
+  <img src="./assets/stack/payloadcms.svg" width="88" alt="Payload CMS">
+  <img src="./assets/stack/mysql.svg" width="88" alt="MySQL">
+  <img src="./assets/stack/sqlite.svg" width="88" alt="SQLite">
+  <img src="./assets/stack/redis.svg" width="88" alt="Redis">
+  <img src="./assets/stack/ubuntu.svg" width="88" alt="Ubuntu">
+  <img src="./assets/stack/nginx.svg" width="88" alt="NGINX">
+  <img src="./assets/stack/cloudflare.svg" width="88" alt="Cloudflare">
+  <img src="./assets/stack/letsencrypt.svg" width="88" alt="Let's Encrypt">
+  <img src="./assets/stack/github.svg" width="88" alt="GitHub">
+</p>
+
+### Selected work
+
+| Project | What it is | |
+|---|---|---|
+| **Innovarco DZ** | ERP for a construction company in Algiers, running on a server inside its own office | [Case study](https://chb-software.com/en/work/innovarco-dz) |
+| **AmiFlex** | Digital store and mobile top-up platform with instant delivery and reseller wallets | [Case study](https://chb-software.com/en/work/amiflex) · [Live site](https://amiflex.store/) |
+
+My repositories are private: client systems and products still in development. The case studies show what the systems do.
+
+### Start a project
+
+[chb-software.com](https://chb-software.com/en/contact) · [CHB-software@protonmail.com](mailto:CHB-software@protonmail.com) · Arabic, French, English
