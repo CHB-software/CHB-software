@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://chb-software.com/en/contact"><img src="./assets/btn-start.svg" height="44" alt="Start a project"></a>
   <a href="https://wa.me/15819052993"><img src="./assets/btn-whatsapp.svg" height="44" alt="WhatsApp"></a>
-  <a href="mailto:CHB-software@protonmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
+  <a href="mailto:contact@chb-software.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
   <a href="https://www.linkedin.com/in/charafeddine-bourzami-653590458"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
@@ -47,4 +47,4 @@ My repositories are private: client systems and products still in development. T
 
 Send me the spreadsheet or the process that slows you down. I'll tell you honestly whether software can fix it.
 
-[chb-software.com](https://chb-software.com/en/contact) · [CHB-software@protonmail.com](mailto:CHB-software@protonmail.com) · Arabic, French, English
+[chb-software.com](https://chb-software.com/en/contact) · [contact@chb-software.com](mailto:contact@chb-software.com) · Arabic, French, English
