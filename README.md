@@ -39,7 +39,7 @@ I'm Charafeddine, an independent full-stack developer. **CHB Software** is the n
 | Project | What it is | |
 |---|---|---|
 | **Innovarco DZ** | ERP for a construction company in Algiers, running on a server inside its own office | [Case study](https://chb-software.com/en/work/innovarco-dz) |
-| **AmiFlex** | Digital store and mobile top-up platform with instant delivery and reseller wallets | [Case study](https://chb-software.com/en/work/amiflex) · [Live site](https://amiflex.store/) |
+| **AmiFlex** | App for shop owners in Algeria: mobile top-up, home internet, game cards and bill payments from one balance | [Case study](https://chb-software.com/en/work/amiflex) · [Live site](https://amiflex.store/) |
 
 My repositories are private: client systems and products still in development. The case studies show what the systems do.
 
