@@ -40,6 +40,8 @@ I'm Charafeddine, an independent full-stack developer. **CHB Software** is the n
 |---|---|---|
 | **Innovarco DZ** | ERP for a construction company in Algiers, running on a server inside its own office | [Case study](https://chb-software.com/en/work/innovarco-dz) |
 | **AmiFlex** | App for shop owners in Algeria: mobile top-up, home internet, game cards and bill payments from one balance | [Case study](https://chb-software.com/en/work/amiflex) · [Live site](https://amiflex.store/) |
+| **CHB DentalCore** | Desktop software for dental clinics that works without internet: patients, appointments, tooth chart and billing | [Case study](https://chb-software.com/en/work/dentalcore) |
+| **CHB TechCore** | Desktop software for phone shops: point of sale, stock with IMEI and repair tickets, also offline | [Case study](https://chb-software.com/en/work/techcore) |
 
 My repositories are private: client systems and products still in development. The case studies show what the systems do.
 
